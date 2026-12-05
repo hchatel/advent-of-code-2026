@@ -20,17 +20,13 @@ const inputLines: InputLine[] = readInput(import.meta.dirname).split("\n");
 // -------------
 
 const problem1: Solver = () => {
-  let result = 0;
   console.log("Input lines: ", inputLines);
 
-  return result;
+  return 0;
 };
 
 // const problem2: Solver = () => {
-//   let result = 0;
-//   console.log("Input lines: ", inputLines);
-
-//   return result;
+//   return 0;
 // };
 
 // ---------------
